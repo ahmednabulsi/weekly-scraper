@@ -12,8 +12,8 @@ Each event already carries structured title/start/end/venue/image, plus a native
 `featured` boolean, so featured events come free here (no homepage scraping).
 
 Usage:
-    python fetch_wvmuslim_events.py                        # current month
-    python fetch_wvmuslim_events.py --months 3             # current + next 2
+    python fetch_wvmuslim_events.py                        # today -> end of this month
+    python fetch_wvmuslim_events.py --months 3             # today -> end of 2 months out
     python fetch_wvmuslim_events.py --start 2026-07-01 --end 2026-07-31
     python fetch_wvmuslim_events.py --featured-only        # only featured events
     python fetch_wvmuslim_events.py -o data/wv_events.json
@@ -98,22 +98,29 @@ def fetch_range(session, start, end, featured_only=False):
 
 
 def default_window(months):
-    """Return (start, end) spanning the current month through `months` total."""
+    """Return (start, end) running from TODAY through the end of the month
+    `months - 1` ahead.
+
+    Deliberately starts at today, not the 1st: the consumer caps the feed at the
+    first 50 events in chronological order, so a window opening at the start of
+    the month means a run late in the month publishes 50 events that have
+    already happened and the app shows nothing upcoming. Pair this with
+    --months 2 in CI so a run on the 29th still has a month of runway.
+    """
     today = date.today()
-    start = today.replace(day=1)
     y, m = today.year, today.month
     for _ in range(months - 1):
         m += 1
         if m > 12:
             m, y = 1, y + 1
     end = date(y, m, calendar.monthrange(y, m)[1])
-    return start.isoformat(), end.isoformat()
+    return today.isoformat(), end.isoformat()
 
 
 def main():
     ap = argparse.ArgumentParser(description="Fetch WV Muslim Association events to JSON.")
     ap.add_argument("--months", type=int, default=1,
-                    help="Number of months from the current one to fetch (default 1). Ignored if --start/--end given.")
+                    help="Months of runway from today (default 1 = rest of this month). Ignored if --start/--end given.")
     ap.add_argument("--start", help="Start date YYYY-MM-DD (with --end).")
     ap.add_argument("--end", help="End date YYYY-MM-DD (with --start).")
     ap.add_argument("--featured-only", action="store_true", help="Fetch only events flagged featured.")
@@ -133,6 +140,19 @@ def main():
     session = requests.Session()
     events = fetch_range(session, start, end, featured_only=args.featured_only)
     events.sort(key=lambda e: e["start"] or "")
+
+    # Paging a calendar that is being edited can hand back the same event twice.
+    seen = set()
+    deduped = []
+    for e in events:
+        key = (e["title"], e["start"])
+        if key in seen:
+            continue
+        seen.add(key)
+        deduped.append(e)
+    if len(deduped) != len(events):
+        print(f"  dropped {len(events) - len(deduped)} duplicate event(s)", file=sys.stderr)
+    events = deduped
 
     featured = [e for e in events if e["featured"]]
     result = {
