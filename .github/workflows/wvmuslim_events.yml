@@ -26,8 +26,11 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Fetch WV Muslim events (current month)
-        run: python tools/fetch_wvmuslim_events.py --months 1 -o data/wvmuslim_events.json
+      # --months 2 (today through the end of next month) so a run late in the
+      # month still publishes a full slate of upcoming events, not a feed the
+      # consumer's 50-event cap fills entirely with ones already past.
+      - name: Fetch WV Muslim events (today through next month)
+        run: python tools/fetch_wvmuslim_events.py --months 2 -o data/wvmuslim_events.json
 
       - name: Commit and Push changes
         run: |

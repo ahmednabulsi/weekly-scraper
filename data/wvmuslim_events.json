@@ -2,822 +2,12 @@
   "source": "https://wvmuslim.org/calendar/",
   "generated_at": "2026-11-29",
   "window": {
-    "start": "2026-11-01",
-    "end": "2026-11-30"
+    "start": "2026-11-29",
+    "end": "2026-12-31"
   },
-  "count": 88,
+  "count": 86,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-01 10:00:00",
-      "end": "2026-11-01 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-01/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-11-01 13:30:00",
-      "end": "2026-11-01 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-11-01/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-11-01 14:00:00",
-      "end": "2026-11-01 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-11-01/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-11-02 19:00:00",
-      "end": "2026-11-02 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-11-02/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-11-02 20:00:00",
-      "end": "2026-11-02 21:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-3/2026-11-02/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-11-02 21:00:00",
-      "end": "2026-11-02 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-11-02/",
-      "featured": false
-    },
-    {
-      "title": "Reflecting on the Quran",
-      "start": "2026-11-03 10:00:00",
-      "end": "2026-11-03 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-11-03/",
-      "featured": false
-    },
-    {
-      "title": "High School Boys Halaqa",
-      "start": "2026-11-04 18:30:00",
-      "end": "2026-11-04 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
-      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-11-04/",
-      "featured": false
-    },
-    {
-      "title": "The Day of Judgement with Imam Tahir",
-      "start": "2026-11-04 20:30:00",
-      "end": "2026-11-04 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
-      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-3/2026-11-04/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-11-05 10:00:00",
-      "end": "2026-11-05 11:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/04/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters/2026-11-05/",
-      "featured": false
-    },
-    {
-      "title": "Mommy and Me",
-      "start": "2026-11-05 10:00:00",
-      "end": "2026-11-05 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-11-05/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-11-05 19:00:00",
-      "end": "2026-11-05 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-11-05/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-11-05 20:00:00",
-      "end": "2026-11-05 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/afterisga.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-2/2026-11-05/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-11-06 10:45:00",
-      "end": "2026-11-06 23:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran/2026-11-06/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Sh Junaid Bhaiyat",
-      "start": "2026-11-06 12:30:00",
-      "end": "2026-11-06 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-4/",
-      "featured": false
-    },
-    {
-      "title": "LGIC Jumu’ah (1:30 PM) – Samy Hilali",
-      "start": "2026-11-06 13:30:00",
-      "end": "2026-11-06 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-28/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (1:30 PM) – Imam Basil Farooq",
-      "start": "2026-11-06 13:30:00",
-      "end": "2026-11-06 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-imam-basil-farooq-8/",
-      "featured": false
-    },
-    {
-      "title": "An Evening of Quran Recitation",
-      "start": "2026-11-06 19:30:00",
-      "end": "2026-11-06 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners.png",
-      "url": "https://wvmuslim.org/event/an-evening-of-quran-recitation/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-07 10:00:00",
-      "end": "2026-11-07 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-07/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-08 10:00:00",
-      "end": "2026-11-08 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-08/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-11-08 13:30:00",
-      "end": "2026-11-08 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-11-08/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-11-08 14:00:00",
-      "end": "2026-11-08 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-11-08/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-11-09 19:00:00",
-      "end": "2026-11-09 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-11-09/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-11-09 20:00:00",
-      "end": "2026-11-09 21:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-3/2026-11-09/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-11-09 21:00:00",
-      "end": "2026-11-09 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-11-09/",
-      "featured": false
-    },
-    {
-      "title": "Reflecting on the Quran",
-      "start": "2026-11-10 10:00:00",
-      "end": "2026-11-10 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-11-10/",
-      "featured": false
-    },
-    {
-      "title": "The Final Verses",
-      "start": "2026-11-11 20:00:00",
-      "end": "2026-11-11 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
-      "url": "https://wvmuslim.org/event/reflections-from-the-short-surahs-3/2026-11-11/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-11-12 10:00:00",
-      "end": "2026-11-12 11:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/04/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters/2026-11-12/",
-      "featured": false
-    },
-    {
-      "title": "Mommy and Me",
-      "start": "2026-11-12 10:00:00",
-      "end": "2026-11-12 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-11-12/",
-      "featured": false
-    },
-    {
-      "title": "WVMA Youth Groups (Girls)",
-      "start": "2026-11-12 18:30:00",
-      "end": "2026-11-12 20:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
-      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-11-12/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-11-12 19:00:00",
-      "end": "2026-11-12 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-11-12/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-11-12 20:00:00",
-      "end": "2026-11-12 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/afterisga.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-2/2026-11-12/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-11-13 10:45:00",
-      "end": "2026-11-13 23:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran/2026-11-13/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Sh Junaid Bhaiyat",
-      "start": "2026-11-13 12:30:00",
-      "end": "2026-11-13 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-5/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Sh Ahmed Billoo",
-      "start": "2026-11-13 13:30:00",
-      "end": "2026-11-13 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-29/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) – Ihab Badr",
-      "start": "2026-11-13 13:30:00",
-      "end": "2026-11-13 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-ihab-badr-7/",
-      "featured": false
-    },
-    {
-      "title": "Building a Madina – Panel Discussion",
-      "start": "2026-11-13 18:00:00",
-      "end": "2026-11-13 21:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners-1.png",
-      "url": "https://wvmuslim.org/event/building-a-madina-panel-discussion/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-14 10:00:00",
-      "end": "2026-11-14 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-14/",
-      "featured": false
-    },
-    {
-      "title": "Youth Pickle Ball & Pizza",
-      "start": "2026-11-14 12:30:00",
-      "end": "2026-11-14 15:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Bannerspb.png",
-      "url": "https://wvmuslim.org/event/youth-pickle-ball-pizza/",
-      "featured": false
-    },
-    {
-      "title": "Palestinian Cooking Demo & Talk",
-      "start": "2026-11-14 12:30:00",
-      "end": "2026-11-14 13:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/poop.png",
-      "url": "https://wvmuslim.org/event/palestinian-cooking-demo-talk/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-15 10:00:00",
-      "end": "2026-11-15 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-15/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-11-15 13:30:00",
-      "end": "2026-11-15 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-11-15/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-11-15 14:00:00",
-      "end": "2026-11-15 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-11-15/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-11-16 19:00:00",
-      "end": "2026-11-16 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-11-16/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-11-16 20:00:00",
-      "end": "2026-11-16 21:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-3/2026-11-16/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-11-16 21:00:00",
-      "end": "2026-11-16 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-11-16/",
-      "featured": false
-    },
-    {
-      "title": "Reflecting on the Quran",
-      "start": "2026-11-17 10:00:00",
-      "end": "2026-11-17 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-11-17/",
-      "featured": false
-    },
-    {
-      "title": "High School Boys Halaqa",
-      "start": "2026-11-18 18:30:00",
-      "end": "2026-11-18 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
-      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-11-18/",
-      "featured": false
-    },
-    {
-      "title": "The Day of Judgement with Imam Tahir",
-      "start": "2026-11-18 20:30:00",
-      "end": "2026-11-18 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
-      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-3/2026-11-18/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-11-19 10:00:00",
-      "end": "2026-11-19 11:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/04/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters/2026-11-19/",
-      "featured": false
-    },
-    {
-      "title": "Mommy and Me",
-      "start": "2026-11-19 10:00:00",
-      "end": "2026-11-19 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-11-19/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-11-19 19:00:00",
-      "end": "2026-11-19 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-11-19/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-11-19 20:00:00",
-      "end": "2026-11-19 21:00:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/afterisga.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-2/2026-11-19/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-11-20 10:45:00",
-      "end": "2026-11-20 23:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran/2026-11-20/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
-      "start": "2026-11-20 12:30:00",
-      "end": "2026-11-20 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-11-20/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Sh Junaid Bhaiyat",
-      "start": "2026-11-20 13:30:00",
-      "end": "2026-11-20 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-30/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-21 10:00:00",
-      "end": "2026-11-21 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-21/",
-      "featured": false
-    },
-    {
-      "title": "Grand Opening of the Cupertino Islamic Center",
-      "start": "2026-11-21 10:00:00",
-      "end": "2026-11-21 20:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-BannersCIC.png",
-      "url": "https://wvmuslim.org/event/5762/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-22 10:00:00",
-      "end": "2026-11-22 11:30:00",
-      "all_day": false,
-      "venue": "Saratoga Musalla",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class/2026-11-22/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-11-22 13:30:00",
-      "end": "2026-11-22 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-11-22/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-11-22 14:00:00",
-      "end": "2026-11-22 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-11-22/",
-      "featured": false
-    },
-    {
-      "title": "Community Thrift Shop",
-      "start": "2026-11-22 16:00:00",
-      "end": "2026-11-22 18:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Bannersthrift.png",
-      "url": "https://wvmuslim.org/event/community-thrift-shop-2/",
-      "featured": false
-    },
-    {
-      "title": "Used Clothing Collection Drive",
-      "start": "2026-11-22 18:00:00",
-      "end": "2026-11-22 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-BannersDonation.png",
-      "url": "https://wvmuslim.org/event/used-clothing-collection-drive/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-11-23 19:00:00",
-      "end": "2026-11-23 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-11-23/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-11-23 20:00:00",
-      "end": "2026-11-23 21:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-3/2026-11-23/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-11-23 21:00:00",
-      "end": "2026-11-23 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-11-23/",
-      "featured": false
-    },
-    {
-      "title": "Reflecting on the Quran",
-      "start": "2026-11-24 10:00:00",
-      "end": "2026-11-24 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-11-24/",
-      "featured": false
-    },
-    {
-      "title": "The Final Verses",
-      "start": "2026-11-25 20:00:00",
-      "end": "2026-11-25 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
-      "url": "https://wvmuslim.org/event/the-final-verses/2026-11-25/",
-      "featured": false
-    },
-    {
-      "title": "Isha & Khatera with Sh. Junaid",
-      "start": "2026-11-25 20:00:00",
-      "end": "2026-11-25 20:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Jun2.png",
-      "url": "https://wvmuslim.org/event/isha-khatera-with-sh-junaid-2/",
-      "featured": false
-    },
-    {
-      "title": "Mommy and Me",
-      "start": "2026-11-26 10:00:00",
-      "end": "2026-11-26 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-11-26/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-11-26 10:00:00",
-      "end": "2026-11-26 11:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-11-26/",
-      "featured": false
-    },
-    {
-      "title": "WVMA Youth Groups (Girls)",
-      "start": "2026-11-26 18:30:00",
-      "end": "2026-11-26 20:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
-      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-11-26/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-11-26 19:00:00",
-      "end": "2026-11-26 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-11-26/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-11-26 20:00:00",
-      "end": "2026-11-26 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-11-26/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-11-27 10:45:00",
-      "end": "2026-11-27 12:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-11-27/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Kareem Syed",
-      "start": "2026-11-27 12:30:00",
-      "end": "2026-11-27 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (1:30 PM) – Imam Basil Farooq",
-      "start": "2026-11-27 13:30:00",
-      "end": "2026-11-27 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba-3/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Shaykh Junaid Bhaiyat",
-      "start": "2026-11-27 13:30:00",
-      "end": "2026-11-27 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-31/",
-      "featured": false
-    },
-    {
-      "title": "The Steadfast Heart with Sh. Junaid",
-      "start": "2026-11-27 20:00:00",
-      "end": "2026-11-27 21:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-BannersJ.png",
-      "url": "https://wvmuslim.org/event/the-steadfast-heart-with-sh-junaid/",
-      "featured": false
-    },
-    {
-      "title": "Fajr & Coffee with Sh. Junaid",
-      "start": "2026-11-28 06:10:00",
-      "end": "2026-11-28 07:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Junfajr.png",
-      "url": "https://wvmuslim.org/event/fajr-coffee-with-sh-junaid/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-11-28 10:00:00",
-      "end": "2026-11-28 11:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-11-28/",
-      "featured": false
-    },
     {
       "title": "Juz Amma Qur’an Class",
       "start": "2026-11-29 10:00:00",
@@ -886,6 +76,796 @@
       "venue": null,
       "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-11-30/",
+      "featured": false
+    },
+    {
+      "title": "Reflecting on the Quran",
+      "start": "2026-12-01 10:00:00",
+      "end": "2026-12-01 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-01/",
+      "featured": false
+    },
+    {
+      "title": "Chapters of My Life – Sisters Workshop",
+      "start": "2026-12-02 10:00:00",
+      "end": "2026-12-02 12:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Bannersbas.png",
+      "url": "https://wvmuslim.org/event/chapters-of-my-life-sisters-workshop/",
+      "featured": false
+    },
+    {
+      "title": "High School Boys Halaqa",
+      "start": "2026-12-02 18:30:00",
+      "end": "2026-12-02 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
+      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-02/",
+      "featured": false
+    },
+    {
+      "title": "The Day of Judgement with Imam Tahir",
+      "start": "2026-12-02 20:30:00",
+      "end": "2026-12-02 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
+      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-02/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-03 10:00:00",
+      "end": "2026-12-03 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-03/",
+      "featured": false
+    },
+    {
+      "title": "Arabic Grammar for Urdu-speaking Sisters",
+      "start": "2026-12-03 10:00:00",
+      "end": "2026-12-03 11:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-03/",
+      "featured": false
+    },
+    {
+      "title": "Rooted in Reflection",
+      "start": "2026-12-03 19:00:00",
+      "end": "2026-12-03 20:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-03/",
+      "featured": false
+    },
+    {
+      "title": "After Isha Reflections with Imam Basil",
+      "start": "2026-12-03 20:00:00",
+      "end": "2026-12-03 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
+      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-03/",
+      "featured": false
+    },
+    {
+      "title": "Journey Through the Quran",
+      "start": "2026-12-04 10:45:00",
+      "end": "2026-12-04 12:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-04/",
+      "featured": false
+    },
+    {
+      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "start": "2026-12-04 12:30:00",
+      "end": "2026-12-04 13:30:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-04/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "start": "2026-12-04 13:30:00",
+      "end": "2026-12-04 14:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-04/",
+      "featured": false
+    },
+    {
+      "title": "Quran Night with Furqaan Foundation",
+      "start": "2026-12-04 18:00:00",
+      "end": "2026-12-04 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-BannersFN.png",
+      "url": "https://wvmuslim.org/event/quran-night-with-furqaan-foundation/",
+      "featured": false
+    },
+    {
+      "title": "Youth Hike",
+      "start": "2026-12-05 09:00:00",
+      "end": "2026-12-05 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/yHike.png",
+      "url": "https://wvmuslim.org/event/youth-hike/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-05 10:00:00",
+      "end": "2026-12-05 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-05/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-06 10:00:00",
+      "end": "2026-12-06 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-06/",
+      "featured": false
+    },
+    {
+      "title": "Gardening Group Meet-up",
+      "start": "2026-12-06 13:30:00",
+      "end": "2026-12-06 14:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
+      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-06/",
+      "featured": false
+    },
+    {
+      "title": "Pages to Purpose",
+      "start": "2026-12-06 14:00:00",
+      "end": "2026-12-06 16:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
+      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-06/",
+      "featured": false
+    },
+    {
+      "title": "Between the Verses",
+      "start": "2026-12-07 19:00:00",
+      "end": "2026-12-07 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-07/",
+      "featured": false
+    },
+    {
+      "title": "Stories of the Prophets with Ihab Badr",
+      "start": "2026-12-07 20:00:00",
+      "end": "2026-12-07 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-07/",
+      "featured": false
+    },
+    {
+      "title": "80% of Quranic Words Halaqa",
+      "start": "2026-12-07 21:00:00",
+      "end": "2026-12-07 22:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-07/",
+      "featured": false
+    },
+    {
+      "title": "Reflecting on the Quran",
+      "start": "2026-12-08 10:00:00",
+      "end": "2026-12-08 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-08/",
+      "featured": false
+    },
+    {
+      "title": "The Final Verses",
+      "start": "2026-12-09 20:00:00",
+      "end": "2026-12-09 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
+      "url": "https://wvmuslim.org/event/the-final-verses/2026-12-09/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-10 10:00:00",
+      "end": "2026-12-10 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "Arabic Grammar for Urdu-speaking Sisters",
+      "start": "2026-12-10 10:00:00",
+      "end": "2026-12-10 11:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "WVMA Youth Groups (Girls)",
+      "start": "2026-12-10 18:30:00",
+      "end": "2026-12-10 20:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
+      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "Rooted in Reflection",
+      "start": "2026-12-10 19:00:00",
+      "end": "2026-12-10 20:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "After Isha Reflections with Imam Basil",
+      "start": "2026-12-10 20:00:00",
+      "end": "2026-12-10 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
+      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "Journey Through the Quran",
+      "start": "2026-12-11 10:45:00",
+      "end": "2026-12-11 12:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-11/",
+      "featured": false
+    },
+    {
+      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "start": "2026-12-11 12:30:00",
+      "end": "2026-12-11 13:30:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-11/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "start": "2026-12-11 13:30:00",
+      "end": "2026-12-11 14:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-11/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-12/",
+      "featured": false
+    },
+    {
+      "title": "Masjid Clean up",
+      "start": "2026-12-12 10:00:00",
+      "end": "2026-12-12 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Masjid-Clean-up-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/masjid-clean-up-4/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-13 10:00:00",
+      "end": "2026-12-13 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-13/",
+      "featured": false
+    },
+    {
+      "title": "Gardening Group Meet-up",
+      "start": "2026-12-13 13:30:00",
+      "end": "2026-12-13 14:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
+      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-13/",
+      "featured": false
+    },
+    {
+      "title": "Pages to Purpose",
+      "start": "2026-12-13 14:00:00",
+      "end": "2026-12-13 16:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
+      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-13/",
+      "featured": false
+    },
+    {
+      "title": "Between the Verses",
+      "start": "2026-12-14 19:00:00",
+      "end": "2026-12-14 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-14/",
+      "featured": false
+    },
+    {
+      "title": "Stories of the Prophets with Ihab Badr",
+      "start": "2026-12-14 20:00:00",
+      "end": "2026-12-14 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-14/",
+      "featured": false
+    },
+    {
+      "title": "80% of Quranic Words Halaqa",
+      "start": "2026-12-14 21:00:00",
+      "end": "2026-12-14 22:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-14/",
+      "featured": false
+    },
+    {
+      "title": "Reflecting on the Quran",
+      "start": "2026-12-15 10:00:00",
+      "end": "2026-12-15 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-15/",
+      "featured": false
+    },
+    {
+      "title": "High School Boys Halaqa",
+      "start": "2026-12-16 18:30:00",
+      "end": "2026-12-16 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
+      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-16/",
+      "featured": false
+    },
+    {
+      "title": "The Day of Judgement with Imam Tahir",
+      "start": "2026-12-16 20:30:00",
+      "end": "2026-12-16 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
+      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-16/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-17 10:00:00",
+      "end": "2026-12-17 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-17/",
+      "featured": false
+    },
+    {
+      "title": "Arabic Grammar for Urdu-speaking Sisters",
+      "start": "2026-12-17 10:00:00",
+      "end": "2026-12-17 11:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-17/",
+      "featured": false
+    },
+    {
+      "title": "Rooted in Reflection",
+      "start": "2026-12-17 19:00:00",
+      "end": "2026-12-17 20:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-17/",
+      "featured": false
+    },
+    {
+      "title": "After Isha Reflections with Imam Basil",
+      "start": "2026-12-17 20:00:00",
+      "end": "2026-12-17 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
+      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-17/",
+      "featured": false
+    },
+    {
+      "title": "Journey Through the Quran",
+      "start": "2026-12-18 10:45:00",
+      "end": "2026-12-18 12:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-18/",
+      "featured": false
+    },
+    {
+      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "start": "2026-12-18 12:30:00",
+      "end": "2026-12-18 13:30:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-18/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "start": "2026-12-18 13:30:00",
+      "end": "2026-12-18 14:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-18/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-19 10:00:00",
+      "end": "2026-12-19 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-19/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-20 10:00:00",
+      "end": "2026-12-20 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-20/",
+      "featured": false
+    },
+    {
+      "title": "Gardening Group Meet-up",
+      "start": "2026-12-20 13:30:00",
+      "end": "2026-12-20 14:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
+      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-20/",
+      "featured": false
+    },
+    {
+      "title": "Pages to Purpose",
+      "start": "2026-12-20 14:00:00",
+      "end": "2026-12-20 16:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
+      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-20/",
+      "featured": false
+    },
+    {
+      "title": "Between the Verses",
+      "start": "2026-12-21 19:00:00",
+      "end": "2026-12-21 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-21/",
+      "featured": false
+    },
+    {
+      "title": "Stories of the Prophets with Ihab Badr",
+      "start": "2026-12-21 20:00:00",
+      "end": "2026-12-21 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-21/",
+      "featured": false
+    },
+    {
+      "title": "80% of Quranic Words Halaqa",
+      "start": "2026-12-21 21:00:00",
+      "end": "2026-12-21 22:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-21/",
+      "featured": false
+    },
+    {
+      "title": "Reflecting on the Quran",
+      "start": "2026-12-22 10:00:00",
+      "end": "2026-12-22 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-22/",
+      "featured": false
+    },
+    {
+      "title": "The Final Verses",
+      "start": "2026-12-23 20:00:00",
+      "end": "2026-12-23 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
+      "url": "https://wvmuslim.org/event/the-final-verses/2026-12-23/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-24 10:00:00",
+      "end": "2026-12-24 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "Arabic Grammar for Urdu-speaking Sisters",
+      "start": "2026-12-24 10:00:00",
+      "end": "2026-12-24 11:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "WVMA Youth Groups (Girls)",
+      "start": "2026-12-24 18:30:00",
+      "end": "2026-12-24 20:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
+      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "Rooted in Reflection",
+      "start": "2026-12-24 19:00:00",
+      "end": "2026-12-24 20:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "After Isha Reflections with Imam Basil",
+      "start": "2026-12-24 20:00:00",
+      "end": "2026-12-24 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
+      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "Journey Through the Quran",
+      "start": "2026-12-25 10:45:00",
+      "end": "2026-12-25 12:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-25/",
+      "featured": false
+    },
+    {
+      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "start": "2026-12-25 12:30:00",
+      "end": "2026-12-25 13:30:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-25/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "start": "2026-12-25 13:30:00",
+      "end": "2026-12-25 14:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-25/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-26 10:00:00",
+      "end": "2026-12-26 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-26/",
+      "featured": false
+    },
+    {
+      "title": "Juz Amma Qur’an Class",
+      "start": "2026-12-27 10:00:00",
+      "end": "2026-12-27 11:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
+      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-27/",
+      "featured": false
+    },
+    {
+      "title": "Gardening Group Meet-up",
+      "start": "2026-12-27 13:30:00",
+      "end": "2026-12-27 14:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
+      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-27/",
+      "featured": false
+    },
+    {
+      "title": "Pages to Purpose",
+      "start": "2026-12-27 14:00:00",
+      "end": "2026-12-27 16:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
+      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-27/",
+      "featured": false
+    },
+    {
+      "title": "Between the Verses",
+      "start": "2026-12-28 19:00:00",
+      "end": "2026-12-28 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-28/",
+      "featured": false
+    },
+    {
+      "title": "Stories of the Prophets with Ihab Badr",
+      "start": "2026-12-28 20:00:00",
+      "end": "2026-12-28 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-28/",
+      "featured": false
+    },
+    {
+      "title": "80% of Quranic Words Halaqa",
+      "start": "2026-12-28 21:00:00",
+      "end": "2026-12-28 22:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-28/",
+      "featured": false
+    },
+    {
+      "title": "Reflecting on the Quran",
+      "start": "2026-12-29 10:00:00",
+      "end": "2026-12-29 11:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-29/",
+      "featured": false
+    },
+    {
+      "title": "High School Boys Halaqa",
+      "start": "2026-12-30 18:30:00",
+      "end": "2026-12-30 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
+      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-30/",
+      "featured": false
+    },
+    {
+      "title": "The Day of Judgement with Imam Tahir",
+      "start": "2026-12-30 20:30:00",
+      "end": "2026-12-30 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
+      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-30/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-31 10:00:00",
+      "end": "2026-12-31 11:30:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-31/",
+      "featured": false
+    },
+    {
+      "title": "Arabic Grammar for Urdu-speaking Sisters",
+      "start": "2026-12-31 10:00:00",
+      "end": "2026-12-31 11:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
+      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-31/",
+      "featured": false
+    },
+    {
+      "title": "Rooted in Reflection",
+      "start": "2026-12-31 19:00:00",
+      "end": "2026-12-31 20:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-31/",
+      "featured": false
+    },
+    {
+      "title": "After Isha Reflections with Imam Basil",
+      "start": "2026-12-31 20:00:00",
+      "end": "2026-12-31 21:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
+      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-31/",
       "featured": false
     }
   ]
