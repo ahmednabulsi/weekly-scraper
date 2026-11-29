@@ -25,7 +25,7 @@ import html
 import json
 import re
 import sys
-from datetime import date, datetime, timezone
+from datetime import date
 
 import requests
 
@@ -57,25 +57,26 @@ def clean(text):
 
 
 def fix_mec_time(iso):
-    """Correct MEC's double-timezone bug in schema.org startDate/endDate.
+    """Pass schema.org startDate/endDate through unchanged.
 
-    MEC writes the intended local wall-clock time (e.g. 9:30 AM) into the
-    timestamp as if it were UTC, then *also* appends the site's offset — so
-    "9:30 AM Pacific" ships as "2026-07-23T02:30:00-07:00", which is 7h early
-    (8h in PST). The real local time is the UTC wall-clock of that value, so we
-    convert to UTC and re-stamp it with the original offset. Verified against
-    the rendered event-page times for every event in a summer (PDT) and winter
-    (PST) month — the shift is uniform, so this is safe to apply unconditionally.
+    This used to correct MEC's double-timezone bug: MEC wrote the intended
+    local wall-clock time into the timestamp as if it were UTC and *also*
+    appended the site's offset, so "9:30 AM Pacific" shipped as
+    "2026-07-23T02:30:00-07:00" — 7h early (8h in PST) — and the fix was to
+    re-stamp the UTC wall-clock with the original offset.
+
+    MCA's site no longer has that bug, and the correction had become the bug:
+    every event in this feed was published 8h late. Checked 2026-11-29 against
+    the rendered event pages, e.g. Sunday Quran Classes, shown as 2:30 PM:
+
+        JSON-LD   2026-11-29T14:30:00-08:00   (correct as published)
+        corrected 2026-11-29T22:30:00-08:00   (8h late, what shipped)
+
+    Kept as a named no-op rather than deleted from the call sites, so that if
+    MEC's double-stamping ever comes back the compensation has an obvious home
+    and the history explaining it is right here.
     """
-    if not iso:
-        return iso
-    try:
-        dt = datetime.fromisoformat(iso)
-    except (ValueError, TypeError):
-        return iso
-    if dt.tzinfo is None:
-        return iso  # no offset to double-apply; leave as-is
-    return dt.astimezone(timezone.utc).replace(tzinfo=dt.tzinfo).isoformat()
+    return iso
 
 
 def parse_events(month_html):
