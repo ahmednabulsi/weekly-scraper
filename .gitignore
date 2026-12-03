@@ -22,3 +22,7 @@ Icon
 
 # Local monthly prayer update checkpoint
 update_prayers_monthly_progress.json
+
+# Prayer times now live in the DB and are served by api/prayers.php;
+# the per-mosque JSON files are kept locally only (masjid-sdk reads them).
+prayer-times/
