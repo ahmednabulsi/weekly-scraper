@@ -1,43 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "window": {
-    "start": "2026-12-02",
+    "start": "2026-12-03",
     "end": "2027-01-31"
   },
-  "count": 153,
+  "count": 150,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Chapters of My Life – Sisters Workshop",
-      "start": "2026-12-02 10:00:00",
-      "end": "2026-12-02 12:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Bannersbas.png",
-      "url": "https://wvmuslim.org/event/chapters-of-my-life-sisters-workshop/",
-      "featured": false
-    },
-    {
-      "title": "High School Boys Halaqa",
-      "start": "2026-12-02 18:30:00",
-      "end": "2026-12-02 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
-      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-02/",
-      "featured": false
-    },
-    {
-      "title": "The Day of Judgement with Imam Tahir",
-      "start": "2026-12-02 20:30:00",
-      "end": "2026-12-02 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
-      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-02/",
-      "featured": false
-    },
     {
       "title": "Mommy and Me",
       "start": "2026-12-03 10:00:00",
