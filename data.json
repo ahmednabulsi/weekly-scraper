@@ -1,5 +1,5 @@
 {
-    "date_scraped": "2026-12-04 08:03:55.826342",
+    "date_scraped": "2026-12-04 08:14:54.111256",
     "data": [
         {
             "location": "MCA",
@@ -7,12 +7,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Sh. Alauddin El-Bakri"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Mufti Saad Khan"
                 }
             ]
         },
@@ -22,7 +22,7 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:30 PM",
-                    "speaker": null
+                    "speaker": "Br. Ihab Badr"
                 },
                 {
                     "label": "2nd Jummah",
@@ -244,12 +244,12 @@
                 {
                     "label": "Jummah 1",
                     "time": "12:25 PM",
-                    "speaker": null
+                    "speaker": "Dr. Yousuf Alshehabi"
                 },
                 {
                     "label": "Jummah 2",
                     "time": "1:25 PM",
-                    "speaker": null
+                    "speaker": "Imam Tahir Anwar"
                 }
             ]
         },
