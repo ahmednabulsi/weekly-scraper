@@ -28,15 +28,16 @@ from jummah_store import (
     strip_tags,
 )
 
-URL = "https://www.eicsanjose.org/wp/"
+# /wp/ now 308-redirects here; use the canonical URL directly.
+URL = "https://www.eicsanjose.org/"
 LOCATION = "Evergreen"
 
 SLOT_RE = re.compile(
-    r"<li\b[^>]*>(?P<body>(?:(?!</li>).)*Jumu(?:&#x27;|&#39;|')?ah(?:(?!</li>).)*)</li>",
+    r"<li\b[^>]*>(?P<body>(?:(?!</li>).)*Jumu(?:&#x27;|&#39;|')?ah?(?:(?!</li>).)*)</li>",
     re.IGNORECASE | re.DOTALL,
 )
 LABEL_RE = re.compile(
-    r">\s*(\d+)(?:st|nd|rd|th)\s*Jumu(?:&#x27;|&#39;|')?ah\s*<", re.IGNORECASE
+    r">\s*(\d+)(?:st|nd|rd|th)\s*Jumu(?:&#x27;|&#39;|')?ah?\s*<", re.IGNORECASE
 )
 KHUTBAH_RE = re.compile(r"Khutbah\s*(?:<[^>]+>\s*)*([^<]+)", re.IGNORECASE)
 PARAGRAPH_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.IGNORECASE | re.DOTALL)

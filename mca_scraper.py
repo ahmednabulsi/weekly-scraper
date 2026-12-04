@@ -17,6 +17,7 @@ so the Friday speakers can be read with plain regex parsing.
 import re
 import sys
 import time
+from datetime import date
 
 import requests
 
@@ -53,13 +54,34 @@ def extract_section(html, section_id):
     return html[table_start:table_end]
 
 
+# Consecutive Jummahs are 7 days apart, so any posted date within 3 days of
+# the target Friday can only be referring to that same Friday. Allowing that
+# much slack absorbs an off-by-one typo on the site -- MCA labelled the
+# 2026-12-04 khateebs "(12/5)" -- while still rejecting last week's leftovers.
+DATE_SLACK_DAYS = 3
+
+
+def posted_date_is_current(month, day, target_friday):
+    """Does a bare "(M/D)" from the page refer to the Friday we want?"""
+    target = target_friday.date() if hasattr(target_friday, "date") else target_friday
+    # The page omits the year, so try the neighbours too for Dec/Jan wrap.
+    for year in (target.year - 1, target.year, target.year + 1):
+        try:
+            posted = date(year, month, day)
+        except ValueError:
+            continue  # e.g. "2/30" from a typo
+        if abs((posted - target).days) <= DATE_SLACK_DAYS:
+            return True
+    return False
+
+
 def parse_speaker(raw, target_friday):
     """
     Pull the khateeb name out of a cell like
     'Br. Omar Ahmad (11/6) (*no outside overflow)'.
 
-    Returns None when no name is posted, or when the posted date does not
-    match the upcoming Friday (i.e. the site still shows last week's name).
+    Returns None when no name is posted, or when the posted date belongs to a
+    different week (i.e. the site still shows last week's name).
     """
     if not raw:
         return None
@@ -71,7 +93,7 @@ def parse_speaker(raw, target_friday):
     date_match = re.search(r"\((\d{1,2})\s*/\s*(\d{1,2})\)", text)
     if date_match:
         month, day = int(date_match.group(1)), int(date_match.group(2))
-        if (month, day) != (target_friday.month, target_friday.day):
+        if not posted_date_is_current(month, day, target_friday):
             return None
 
     return clean_speaker(text)
