@@ -1,51 +1,21 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "window": {
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2027-01-31"
   },
-  "count": 150,
+  "count": 158,
   "featured_count": 0,
   "events": [
     {
-      "title": "Mommy and Me",
-      "start": "2026-12-03 10:00:00",
-      "end": "2026-12-03 11:30:00",
+      "title": "Storytime en Español",
+      "start": "2026-12-04 10:00:00",
+      "end": "2026-12-04 11:00:00",
       "all_day": false,
       "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-03/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-12-03 10:00:00",
-      "end": "2026-12-03 11:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-03/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-12-03 19:00:00",
-      "end": "2026-12-03 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-03/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-12-03 20:00:00",
-      "end": "2026-12-03 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-03/",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-04/",
       "featured": false
     },
     {
@@ -59,23 +29,33 @@
       "featured": false
     },
     {
-      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "title": "Prospect Jumu’ah (12:30 PM) – Shaykh Yousuf Mekawy",
       "start": "2026-12-04 12:30:00",
       "end": "2026-12-04 13:30:00",
       "all_day": false,
       "venue": "Prospect Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-04/",
+      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay-2/",
       "featured": false
     },
     {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "title": "Prospect Jumu’ah (1:30 PM) – Shaykh Yousuf Mekawy",
+      "start": "2026-12-04 13:30:00",
+      "end": "2026-12-04 14:00:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba-3/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – Imam Basil Farooq",
       "start": "2026-12-04 13:30:00",
       "end": "2026-12-04 14:00:00",
       "all_day": false,
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-04/",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-32/",
       "featured": false
     },
     {
@@ -106,6 +86,26 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
       "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-05/",
+      "featured": false
+    },
+    {
+      "title": "Little Hearts Storytime",
+      "start": "2026-12-05 10:30:00",
+      "end": "2026-12-05 11:30:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/storytime.png",
+      "url": "https://wvmuslim.org/event/little-hearts-storytime-3/",
+      "featured": false
+    },
+    {
+      "title": "Our First Community Qiyam at CIC",
+      "start": "2026-12-05 20:30:00",
+      "end": "2026-12-05 21:30:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/qiyam.png",
+      "url": "https://wvmuslim.org/event/our-first-community-qiyam-at-cic/",
       "featured": false
     },
     {
@@ -236,6 +236,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
       "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-10/",
+      "featured": false
+    },
+    {
+      "title": "Storytime en Español",
+      "start": "2026-12-11 10:00:00",
+      "end": "2026-12-11 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-11/",
       "featured": false
     },
     {
@@ -419,6 +429,16 @@
       "featured": false
     },
     {
+      "title": "Storytime en Español",
+      "start": "2026-12-18 10:00:00",
+      "end": "2026-12-18 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-18/",
+      "featured": false
+    },
+    {
       "title": "Journey Through the Quran",
       "start": "2026-12-18 10:45:00",
       "end": "2026-12-18 12:00:00",
@@ -586,6 +606,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
       "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "Storytime en Español",
+      "start": "2026-12-25 10:00:00",
+      "end": "2026-12-25 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-25/",
       "featured": false
     },
     {
@@ -759,6 +789,16 @@
       "featured": false
     },
     {
+      "title": "Storytime en Español",
+      "start": "2027-01-01 10:00:00",
+      "end": "2027-01-01 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2027-01-01/",
+      "featured": false
+    },
+    {
       "title": "Journey Through the Quran",
       "start": "2027-01-01 10:45:00",
       "end": "2027-01-01 12:00:00",
@@ -926,6 +966,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
       "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2027-01-07/",
+      "featured": false
+    },
+    {
+      "title": "Storytime en Español",
+      "start": "2027-01-08 10:00:00",
+      "end": "2027-01-08 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2027-01-08/",
       "featured": false
     },
     {
@@ -1099,6 +1149,16 @@
       "featured": false
     },
     {
+      "title": "Storytime en Español",
+      "start": "2027-01-15 10:00:00",
+      "end": "2027-01-15 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2027-01-15/",
+      "featured": false
+    },
+    {
       "title": "Journey Through the Quran",
       "start": "2027-01-15 10:45:00",
       "end": "2027-01-15 12:00:00",
@@ -1269,6 +1329,16 @@
       "featured": false
     },
     {
+      "title": "Storytime en Español",
+      "start": "2027-01-22 10:00:00",
+      "end": "2027-01-22 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2027-01-22/",
+      "featured": false
+    },
+    {
       "title": "Journey Through the Quran",
       "start": "2027-01-22 10:45:00",
       "end": "2027-01-22 12:00:00",
@@ -1436,6 +1506,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
       "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2027-01-28/",
+      "featured": false
+    },
+    {
+      "title": "Storytime en Español",
+      "start": "2027-01-29 10:00:00",
+      "end": "2027-01-29 11:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
+      "url": "https://wvmuslim.org/event/storytime-en-espanol/2027-01-29/",
       "featured": false
     },
     {
