@@ -1,5 +1,5 @@
 {
-    "date_scraped": "2026-11-28 13:48:06.421921",
+    "date_scraped": "2026-12-04 08:03:55.826342",
     "data": [
         {
             "location": "MCA",
@@ -37,12 +37,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Shaykh Faraz Khan"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Shaykh Yahya Rhodus"
                 }
             ]
         },
@@ -52,17 +52,17 @@
                 {
                     "label": "1st Jummah - Prospect Center",
                     "time": "12:30 PM",
-                    "speaker": null
+                    "speaker": "Shaykh Yousuf Mekawy"
                 },
                 {
                     "label": "2nd Jummah - Prospect Center",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Shaykh Yousuf Mekawy"
                 },
                 {
                     "label": "3rd Jummah - LGIC",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Imam Basil Farooq"
                 }
             ]
         },
