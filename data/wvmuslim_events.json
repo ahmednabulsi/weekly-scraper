@@ -1,73 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "window": {
-    "start": "2026-12-04",
+    "start": "2026-12-05",
     "end": "2027-01-31"
   },
-  "count": 158,
+  "count": 152,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Storytime en Español",
-      "start": "2026-12-04 10:00:00",
-      "end": "2026-12-04 11:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
-      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-04/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-12-04 10:45:00",
-      "end": "2026-12-04 12:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-04/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Shaykh Yousuf Mekawy",
-      "start": "2026-12-04 12:30:00",
-      "end": "2026-12-04 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay-2/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (1:30 PM) – Shaykh Yousuf Mekawy",
-      "start": "2026-12-04 13:30:00",
-      "end": "2026-12-04 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba-3/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Imam Basil Farooq",
-      "start": "2026-12-04 13:30:00",
-      "end": "2026-12-04 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-32/",
-      "featured": false
-    },
-    {
-      "title": "Quran Night with Furqaan Foundation",
-      "start": "2026-12-04 18:00:00",
-      "end": "2026-12-04 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-BannersFN.png",
-      "url": "https://wvmuslim.org/event/quran-night-with-furqaan-foundation/",
-      "featured": false
-    },
     {
       "title": "Youth Hike",
       "start": "2026-12-05 09:00:00",
