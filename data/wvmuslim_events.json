@@ -1,53 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "window": {
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2027-01-31"
   },
-  "count": 152,
+  "count": 148,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Youth Hike",
-      "start": "2026-12-05 09:00:00",
-      "end": "2026-12-05 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/yHike.png",
-      "url": "https://wvmuslim.org/event/youth-hike/",
-      "featured": false
-    },
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-12-05 10:00:00",
-      "end": "2026-12-05 11:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-05/",
-      "featured": false
-    },
-    {
-      "title": "Little Hearts Storytime",
-      "start": "2026-12-05 10:30:00",
-      "end": "2026-12-05 11:30:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/storytime.png",
-      "url": "https://wvmuslim.org/event/little-hearts-storytime-3/",
-      "featured": false
-    },
-    {
-      "title": "Our First Community Qiyam at CIC",
-      "start": "2026-12-05 20:30:00",
-      "end": "2026-12-05 21:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/qiyam.png",
-      "url": "https://wvmuslim.org/event/our-first-community-qiyam-at-cic/",
-      "featured": false
-    },
     {
       "title": "Juz Amma Qur’an Class",
       "start": "2026-12-06 10:00:00",
