@@ -1,43 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "window": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2027-01-31"
   },
-  "count": 148,
+  "count": 145,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-12-06 10:00:00",
-      "end": "2026-12-06 11:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-06/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-12-06 13:30:00",
-      "end": "2026-12-06 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-06/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-12-06 14:00:00",
-      "end": "2026-12-06 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-06/",
-      "featured": false
-    },
     {
       "title": "Between the Verses",
       "start": "2026-12-07 19:00:00",
