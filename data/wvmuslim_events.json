@@ -1,73 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-11",
   "window": {
-    "start": "2026-12-09",
+    "start": "2026-12-11",
     "end": "2027-01-31"
   },
-  "count": 142,
+  "count": 136,
   "featured_count": 0,
   "events": [
-    {
-      "title": "The Final Verses",
-      "start": "2026-12-09 20:00:00",
-      "end": "2026-12-09 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
-      "url": "https://wvmuslim.org/event/the-final-verses/2026-12-09/",
-      "featured": false
-    },
-    {
-      "title": "Mommy and Me",
-      "start": "2026-12-10 10:00:00",
-      "end": "2026-12-10 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-10/",
-      "featured": false
-    },
-    {
-      "title": "Arabic Grammar for Urdu-speaking Sisters",
-      "start": "2026-12-10 10:00:00",
-      "end": "2026-12-10 11:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-10/",
-      "featured": false
-    },
-    {
-      "title": "WVMA Youth Groups (Girls)",
-      "start": "2026-12-10 18:30:00",
-      "end": "2026-12-10 20:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
-      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-12-10/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-12-10 19:00:00",
-      "end": "2026-12-10 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-10/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-12-10 20:00:00",
-      "end": "2026-12-10 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-10/",
-      "featured": false
-    },
     {
       "title": "Storytime en Español",
       "start": "2026-12-11 10:00:00",
@@ -89,7 +29,7 @@
       "featured": false
     },
     {
-      "title": "Prospect Jumu’ah (12:30 PM) – Zaid Yousef",
+      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
       "start": "2026-12-11 12:30:00",
       "end": "2026-12-11 13:30:00",
       "all_day": false,
@@ -99,23 +39,23 @@
       "featured": false
     },
     {
-      "title": "Prospect Jumu’ah (1:30 PM) – Shaykh Hashim",
-      "start": "2026-12-11 13:30:00",
-      "end": "2026-12-11 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay-2/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Ahmad Badr",
+      "title": "Jumu’ah (1:30 PM) @ LGIC – Zaid Yousef",
       "start": "2026-12-11 13:30:00",
       "end": "2026-12-11 14:00:00",
       "all_day": false,
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
       "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-33/",
+      "featured": false
+    },
+    {
+      "title": "Prospect Jumu’ah (1:30 PM) – Ihab Badr",
+      "start": "2026-12-11 13:30:00",
+      "end": "2026-12-11 14:00:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1-2.png",
+      "url": "https://wvmuslim.org/event/prospect-jumuah-130-pm-ihab-badr/",
       "featured": false
     },
     {
