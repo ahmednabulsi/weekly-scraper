@@ -1,5 +1,5 @@
 {
-    "date_scraped": "2026-12-05 13:57:28.534886",
+    "date_scraped": "2026-12-11 13:58:32.212471",
     "data": [
         {
             "location": "MCA",
@@ -7,12 +7,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Sh. Alauddin El-Bakri"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Ustadh Amin Anderson"
                 }
             ]
         },
@@ -22,12 +22,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:30 PM",
-                    "speaker": null
+                    "speaker": "Br. Baha Shadid"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Dr. Khaled Labib"
                 }
             ]
         },
@@ -37,12 +37,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Imam Basil Farooq"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Dr. Youssef Ismail"
                 }
             ]
         },
@@ -52,17 +52,17 @@
                 {
                     "label": "1st Jummah - Prospect Center",
                     "time": "12:30 PM",
-                    "speaker": null
+                    "speaker": "Farhad Noorzay"
                 },
                 {
-                    "label": "2nd Jummah - Prospect Center",
+                    "label": "2nd Jummah - LGIC",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Zaid Yousef"
                 },
                 {
-                    "label": "3rd Jummah - LGIC",
+                    "label": "3rd Jummah - Prospect Center",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Ihab Badr"
                 }
             ]
         },
@@ -244,12 +244,12 @@
                 {
                     "label": "Jummah 1",
                     "time": "12:25 PM",
-                    "speaker": null
+                    "speaker": "Sh. Sami Rehman"
                 },
                 {
                     "label": "Jummah 2",
                     "time": "1:25 PM",
-                    "speaker": null
+                    "speaker": "Sh. Abdelrazek El-Ghawaby"
                 }
             ]
         },
