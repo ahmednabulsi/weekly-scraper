@@ -1,63 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "window": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2027-01-31"
   },
-  "count": 136,
+  "count": 135,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Storytime en Español",
-      "start": "2026-12-11 10:00:00",
-      "end": "2026-12-11 11:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
-      "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-11/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-12-11 10:45:00",
-      "end": "2026-12-11 12:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-11/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
-      "start": "2026-12-11 12:30:00",
-      "end": "2026-12-11 13:30:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay-3/",
-      "featured": false
-    },
-    {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – Zaid Yousef",
-      "start": "2026-12-11 13:30:00",
-      "end": "2026-12-11 14:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-33/",
-      "featured": false
-    },
-    {
-      "title": "Prospect Jumu’ah (1:30 PM) – Ihab Badr",
-      "start": "2026-12-11 13:30:00",
-      "end": "2026-12-11 14:00:00",
-      "all_day": false,
-      "venue": "Prospect Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1-2.png",
-      "url": "https://wvmuslim.org/event/prospect-jumuah-130-pm-ihab-badr/",
-      "featured": false
-    },
     {
       "title": "Juz Amma Qur’an Class",
       "start": "2026-12-12 10:00:00",
@@ -76,6 +26,16 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Masjid-Clean-up-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/masjid-clean-up-4/",
+      "featured": false
+    },
+    {
+      "title": "Siraat Games, Crafts, & Chai Night",
+      "start": "2026-12-12 17:00:00",
+      "end": "2026-12-12 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners.png",
+      "url": "https://wvmuslim.org/event/siraat-games-crafts-chai-night/",
       "featured": false
     },
     {
@@ -106,6 +66,26 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
       "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-13/",
+      "featured": false
+    },
+    {
+      "title": "Style Me AI",
+      "start": "2026-12-13 14:00:00",
+      "end": "2026-12-13 16:00:00",
+      "all_day": false,
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-1.png",
+      "url": "https://wvmuslim.org/event/style-me-ai/",
+      "featured": false
+    },
+    {
+      "title": "Used Clothing Collection",
+      "start": "2026-12-13 16:00:00",
+      "end": "2026-12-13 18:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-2.png",
+      "url": "https://wvmuslim.org/event/used-clothing-collection/",
       "featured": false
     },
     {
@@ -229,23 +209,33 @@
       "featured": false
     },
     {
-      "title": "Prospect Jumu’ah (12:30 PM) – Farhad Noorzay",
+      "title": "Prospect Jumu’ah (12:30 PM) – Chafik Ziadeh",
       "start": "2026-12-18 12:30:00",
       "end": "2026-12-18 13:30:00",
       "all_day": false,
       "venue": "Prospect Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
-      "url": "https://wvmuslim.org/event/jumuah-1230-pm-tba-3/2026-12-18/",
+      "url": "https://wvmuslim.org/event/prospect-jumuah-1230-pm-farhad-noorzay-4/",
       "featured": false
     },
     {
-      "title": "Jumu’ah (1:30 PM) @ LGIC – TBA",
+      "title": "Prospect Jumu’ah (1:30 PM) – Imam Basil Farooq",
+      "start": "2026-12-18 13:30:00",
+      "end": "2026-12-18 14:00:00",
+      "all_day": false,
+      "venue": "Prospect Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Screenshot-2025-07-09-at-10.51.12-AM-1024x705-1.png",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba-3/",
+      "featured": false
+    },
+    {
+      "title": "Jumu’ah (1:30 PM) @ LGIC – Dr. Ramy Salah",
       "start": "2026-12-18 13:30:00",
       "end": "2026-12-18 14:00:00",
       "all_day": false,
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
-      "url": "https://wvmuslim.org/event/jumuah-130-pm-tba/2026-12-18/",
+      "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-34/",
       "featured": false
     },
     {
