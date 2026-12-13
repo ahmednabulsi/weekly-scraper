@@ -1,43 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "window": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2027-01-31"
   },
-  "count": 135,
+  "count": 132,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-12-12 10:00:00",
-      "end": "2026-12-12 11:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-12/",
-      "featured": false
-    },
-    {
-      "title": "Masjid Clean up",
-      "start": "2026-12-12 10:00:00",
-      "end": "2026-12-12 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Masjid-Clean-up-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/masjid-clean-up-4/",
-      "featured": false
-    },
-    {
-      "title": "Siraat Games, Crafts, & Chai Night",
-      "start": "2026-12-12 17:00:00",
-      "end": "2026-12-12 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners.png",
-      "url": "https://wvmuslim.org/event/siraat-games-crafts-chai-night/",
-      "featured": false
-    },
     {
       "title": "Juz Amma Qur’an Class",
       "start": "2026-12-13 10:00:00",
