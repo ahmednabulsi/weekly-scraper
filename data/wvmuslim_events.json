@@ -1,93 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-15",
   "window": {
-    "start": "2026-12-13",
+    "start": "2026-12-15",
     "end": "2027-01-31"
   },
-  "count": 132,
+  "count": 124,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Juz Amma Qur’an Class",
-      "start": "2026-12-13 10:00:00",
-      "end": "2026-12-13 11:30:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-BannersJuz.png",
-      "url": "https://wvmuslim.org/event/juz-amma-quran-class-2/2026-12-13/",
-      "featured": false
-    },
-    {
-      "title": "Gardening Group Meet-up",
-      "start": "2026-12-13 13:30:00",
-      "end": "2026-12-13 14:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/gardenmeetup.png",
-      "url": "https://wvmuslim.org/event/gardening-group-meet-up-2/2026-12-13/",
-      "featured": false
-    },
-    {
-      "title": "Pages to Purpose",
-      "start": "2026-12-13 14:00:00",
-      "end": "2026-12-13 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-13/",
-      "featured": false
-    },
-    {
-      "title": "Style Me AI",
-      "start": "2026-12-13 14:00:00",
-      "end": "2026-12-13 16:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-1.png",
-      "url": "https://wvmuslim.org/event/style-me-ai/",
-      "featured": false
-    },
-    {
-      "title": "Used Clothing Collection",
-      "start": "2026-12-13 16:00:00",
-      "end": "2026-12-13 18:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-2.png",
-      "url": "https://wvmuslim.org/event/used-clothing-collection/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-12-14 19:00:00",
-      "end": "2026-12-14 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-14/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-12-14 20:00:00",
-      "end": "2026-12-14 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-14/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-12-14 21:00:00",
-      "end": "2026-12-14 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-14/",
-      "featured": false
-    },
     {
       "title": "Reflecting on the Quran",
       "start": "2026-12-15 10:00:00",
@@ -99,13 +19,13 @@
       "featured": false
     },
     {
-      "title": "High School Boys Halaqa",
-      "start": "2026-12-16 18:30:00",
-      "end": "2026-12-16 20:00:00",
+      "title": "Siraat Pathways:Standing Firm: Faith and Resilience Against Islamophobia",
+      "start": "2026-12-15 18:30:00",
+      "end": "2026-12-15 20:00:00",
       "all_day": false,
       "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
-      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-16/",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-4.png",
+      "url": "https://wvmuslim.org/event/siraat-pathwaysstanding-firm-faith-and-resilience-against-islamophobia/",
       "featured": false
     },
     {
@@ -144,7 +64,7 @@
       "end": "2026-12-17 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-17/",
       "featured": false
     },
@@ -334,7 +254,7 @@
       "end": "2026-12-24 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-24/",
       "featured": false
     },
@@ -514,7 +434,7 @@
       "end": "2026-12-31 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-31/",
       "featured": false
     },
@@ -694,7 +614,7 @@
       "end": "2027-01-07 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2027-01-07/",
       "featured": false
     },
@@ -874,7 +794,7 @@
       "end": "2027-01-14 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2027-01-14/",
       "featured": false
     },
@@ -1054,7 +974,7 @@
       "end": "2027-01-21 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2027-01-21/",
       "featured": false
     },
@@ -1234,7 +1154,7 @@
       "end": "2027-01-28 20:00:00",
       "all_day": false,
       "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/rooted-in-Reflection-1920-x-1080-px-1.png",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2027-01-28/",
       "featured": false
     },
