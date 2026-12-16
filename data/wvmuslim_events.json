@@ -1,33 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "window": {
-    "start": "2026-12-15",
+    "start": "2026-12-16",
     "end": "2027-01-31"
   },
   "count": 124,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Reflecting on the Quran",
-      "start": "2026-12-15 10:00:00",
-      "end": "2026-12-15 11:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-15/",
-      "featured": false
-    },
-    {
-      "title": "Siraat Pathways:Standing Firm: Faith and Resilience Against Islamophobia",
-      "start": "2026-12-15 18:30:00",
-      "end": "2026-12-15 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-4.png",
-      "url": "https://wvmuslim.org/event/siraat-pathwaysstanding-firm-faith-and-resilience-against-islamophobia/",
-      "featured": false
-    },
     {
       "title": "The Day of Judgement with Imam Tahir",
       "start": "2026-12-16 20:30:00",
@@ -39,13 +19,13 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2026-12-17 10:00:00",
-      "end": "2026-12-17 11:30:00",
+      "title": "Community Blood Drive",
+      "start": "2026-12-17 09:00:00",
+      "end": "2026-12-17 15:00:00",
       "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-17/",
+      "venue": null,
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-5.png",
+      "url": "https://wvmuslim.org/event/community-blood-drive/",
       "featured": false
     },
     {
@@ -56,6 +36,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-17/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-17 10:30:00",
+      "end": "2026-12-17 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2026-12-17/",
       "featured": false
     },
     {
@@ -126,6 +116,16 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2025/03/Screenshot-2025-03-27-at-2.48.12 PM.png",
       "url": "https://wvmuslim.org/event/jumuah-130-pm-lgic-tba-34/",
+      "featured": false
+    },
+    {
+      "title": "Men Prepare: Meeting the Challenge",
+      "start": "2026-12-19 09:30:00",
+      "end": "2026-12-19 12:00:00",
+      "all_day": false,
+      "venue": "Cupertino Islamic Center",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-6.png",
+      "url": "https://wvmuslim.org/event/men-prepare-meeting-the-challenge/",
       "featured": false
     },
     {
@@ -219,16 +219,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2026-12-24 10:00:00",
-      "end": "2026-12-24 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-24/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2026-12-24 10:00:00",
       "end": "2026-12-24 11:00:00",
@@ -236,6 +226,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-24/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-24 10:30:00",
+      "end": "2026-12-24 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2026-12-24/",
       "featured": false
     },
     {
@@ -409,16 +409,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2026-12-31 10:00:00",
-      "end": "2026-12-31 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2026-12-31/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2026-12-31 10:00:00",
       "end": "2026-12-31 11:00:00",
@@ -426,6 +416,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2026-12-31/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2026-12-31 10:30:00",
+      "end": "2026-12-31 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2026-12-31/",
       "featured": false
     },
     {
@@ -579,16 +579,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2027-01-07 10:00:00",
-      "end": "2027-01-07 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2027-01-07/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2027-01-07 10:00:00",
       "end": "2027-01-07 11:00:00",
@@ -596,6 +586,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2027-01-07/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2027-01-07 10:30:00",
+      "end": "2027-01-07 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2027-01-07/",
       "featured": false
     },
     {
@@ -769,16 +769,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2027-01-14 10:00:00",
-      "end": "2027-01-14 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2027-01-14/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2027-01-14 10:00:00",
       "end": "2027-01-14 11:00:00",
@@ -786,6 +776,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2027-01-14/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2027-01-14 10:30:00",
+      "end": "2027-01-14 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2027-01-14/",
       "featured": false
     },
     {
@@ -939,16 +939,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2027-01-21 10:00:00",
-      "end": "2027-01-21 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2027-01-21/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2027-01-21 10:00:00",
       "end": "2027-01-21 11:00:00",
@@ -956,6 +946,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2027-01-21/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2027-01-21 10:30:00",
+      "end": "2027-01-21 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2027-01-21/",
       "featured": false
     },
     {
@@ -1129,16 +1129,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2027-01-28 10:00:00",
-      "end": "2027-01-28 11:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me/2027-01-28/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2027-01-28 10:00:00",
       "end": "2027-01-28 11:00:00",
@@ -1146,6 +1136,16 @@
       "venue": "Cupertino Islamic Center",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/11/arabic-class-for-urdu-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/arabic-grammar-for-urdu-speaking-sisters-3/2027-01-28/",
+      "featured": false
+    },
+    {
+      "title": "Mommy and Me",
+      "start": "2027-01-28 10:30:00",
+      "end": "2027-01-28 12:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
+      "url": "https://wvmuslim.org/event/mommy-and-me-2/2027-01-28/",
       "featured": false
     },
     {
