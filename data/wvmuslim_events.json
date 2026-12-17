@@ -1,23 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "window": {
-    "start": "2026-12-16",
+    "start": "2026-12-17",
     "end": "2027-01-31"
   },
   "count": 124,
   "featured_count": 0,
   "events": [
-    {
-      "title": "The Day of Judgement with Imam Tahir",
-      "start": "2026-12-16 20:30:00",
-      "end": "2026-12-16 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
-      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-16/",
-      "featured": false
-    },
     {
       "title": "Community Blood Drive",
       "start": "2026-12-17 09:00:00",
@@ -166,6 +156,16 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
       "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-20/",
+      "featured": false
+    },
+    {
+      "title": "Sisters Learn to Protect Themselves",
+      "start": "2026-12-20 18:00:00",
+      "end": "2026-12-20 20:00:00",
+      "all_day": false,
+      "venue": "Los Gatos Islamic Center (LGIC)",
+      "image": "https://wvmuslim.org/wp-content/uploads/2026/12/Website-Banners-7.png",
+      "url": "https://wvmuslim.org/event/sisters-learn-to-protect-themselves/",
       "featured": false
     },
     {
