@@ -1,7 +1,7 @@
 {
   "source": "https://www.mcabayarea.org/events-calendar/",
-  "generated_at": "2026-12-16",
-  "count": 53,
+  "generated_at": "2026-12-17",
+  "count": 61,
   "events": [
     {
       "title": "Tajweed for Brothers at Masjid Al-Noor",
@@ -58,6 +58,24 @@
       "description": "The MCA Bookstore, in collaboration with the Women’s Committee, is excited to bring families together every week! Our Story Times are designed to spark a love of reading, strengthen Islamic values, and enrich children’s understanding of their deen in a fun, age-appropriate way. Through stories, songs, and activities, kids develop language, social, and early learning skills.Registration Required"
     },
     {
+      "title": "Matcha & Memories: A Bloom and Belong Program",
+      "start": "2026-12-18T16:30:00-08:00",
+      "end": "2026-12-18T18:00:00-08:00",
+      "location": "MCA Youth Lounge",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MatchaandMemories-scaled.png",
+      "url": "https://www.mcabayarea.org/mec-events/matcha-memories/?occurrence=2026-12-18",
+      "description": "Sisters ages 11–14, join us as we reflect on the past year and look ahead to the growth and beauty of the next through fun scrapbooking and journaling!    Speaker/Sponsor: Led by Sr. Mariam Sarhan, presented by MCA Youth and IRTIQA: Growth in Faith    When: Friday, December 18th, 4:30 PM – 6:00 PM    Where: MCA Youth Lounge    RSVP"
+    },
+    {
+      "title": "Making the Most of Hardships w/ Sumayyah Rawashdeh (AMFT)",
+      "start": "2026-12-18T19:30:00-08:00",
+      "end": "2026-12-18T21:00:00-08:00",
+      "location": "MCA Khadijah Banquet Hall",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/December-18th-Event-1.png",
+      "url": "https://www.mcabayarea.org/mec-events/making-the-most-of-hardships/?occurrence=2026-12-18",
+      "description": "Join the MCA Wellness Committee and Khalil Center for an insightful evening with Sumayyah Rawashdeh (AMFT) as we explore how to navigate life's hardships, build emotional resilience, and find opportunities for personal and spiritual growth through life's challenges.    When: Friday, December 18 | 7:30 PM (After Isha)    Where: MCA Khadijah Banquet Hall"
+    },
+    {
       "title": "Free Food Distribution (Sign-Up Required) via Support Life Foundation",
       "start": "2026-12-19T08:00:00-08:00",
       "end": "2026-12-19T09:00:00-08:00",
@@ -101,6 +119,42 @@
       "image": "https://www.mcabayarea.org/wp-content/uploads/2025/12/Tajweed-Sisters-Class.jpeg",
       "url": "https://www.mcabayarea.org/mec-events/sisters-beginners-tajweed-class-online-only/?occurrence=2026-12-19",
       "description": "Start your tajweed journey from the basics. Learn essential rules and practice recitation in a beginner-friendly, supportive environment with Dr. Mona Ibrahim.Instructor:Dr. Mona IbrahimWhen: Every Saturday | 1:00–3:00 PMWhere: Online Register Here"
+    },
+    {
+      "title": "Tawhīd During Holidays: Sisters Halaqah & Calligraphy Workshop",
+      "start": "2026-12-19T13:00:00-08:00",
+      "end": "2026-12-19T14:00:00-08:00",
+      "location": "Women's Prayer Hall",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/ICNA-SIsters-8.5x11-1.png",
+      "url": "https://www.mcabayarea.org/mec-events/tawhid-during-holidays/?occurrence=2026-12-19",
+      "description": "Join ICNA Sisters and MCA Women for a special halaqah exploring how to uphold Tawhīd (the Oneness of Allah) and strengthen our Islamic identity during the holiday season. Enjoy a hands-on calligraphy workshop afterward, creating beautiful Qur’anic artwork to adorn your home.    When: Saturday, December 19 | 1:00 PM    Where: MCA Women’s Prayer Hall    RSVP"
+    },
+    {
+      "title": "Muslim Authors Day!",
+      "start": "2026-12-19T16:45:00-08:00",
+      "end": "2026-12-19T19:15:00-08:00",
+      "location": "MCA Khadijah Banquet Hall",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/UPDATED-with-dinner-provided.png",
+      "url": "https://www.mcabayarea.org/mec-events/muslim-authors-day/?occurrence=2026-12-19",
+      "description": "Discover the diverse stories and voices within our community. Presented by MCA Sunshine Seniors welcoming the whole community to attend, this special gathering invites you to enjoy books, stories, and chai while also honoring our elders, founders, and veterans.    Meet local authors writing on everything from navigating dementia and data viz to adventure, learn how to take your own book from idea to print, and enter for free raffle prizes.    Light Dinner provided    When: Saturday, December 19th | 4:50 PM (Maghrib to Isha)    Where: MCA Khadijah Banquet Hall"
+    },
+    {
+      "title": "Movie Night for Sudan",
+      "start": "2026-12-19T19:15:00-08:00",
+      "end": "2026-12-19T21:45:00-08:00",
+      "location": "MCA Khadijah Banquet Hall",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MCA-Youth-Presents-Movie-Night-for-Sudan-1080-x-1350-px.png",
+      "url": "https://www.mcabayarea.org/mec-events/movie-night-for-sudan/?occurrence=2026-12-19",
+      "description": "Join us for a special Movie Night for Sudan, where entertainment meets a meaningful cause! Enjoy an exciting evening with friends while coming together to support our brothers and sisters in Sudan.    Featured Movie: Disney's Big Hero    FREE pizza for registered attendees    Delicious snacks and boba available for purchase — bring cash!    REGISTRATION REQUIRED!    When: Saturday, December 19 | After Isha Prayer    Where: MCA Khadijah Banquet Hall"
+    },
+    {
+      "title": "MCA 3.0 Live Tour",
+      "start": "2026-12-20T10:00:00-08:00",
+      "end": "2026-12-20T12:00:00-08:00",
+      "location": "",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/3.0-tour-video-8.5-x-11-in.png",
+      "url": "https://www.mcabayarea.org/mec-events/mca-3-0-live-tour/?occurrence=2026-12-20",
+      "description": "We’re excited to invite you to an exclusive, behind-the-scenes tour of the MCA 3.0 Campus Expansion! Come see the latest construction progress firsthand and explore the new spaces that will soon serve our growing community, insha’Allah.    From classrooms and youth lounges to sports facilities and community gathering spaces, discover how your generous support is bringing our shared vision to life.    Sunday, December 20, 2026  10:00 AM – 12:00 PM  MCA 3.0 Construction Site    Space is limited to just 20 participants! Advance registration is required."
     },
     {
       "title": "The Kids’ Tafsir Reading Club",
@@ -155,6 +209,15 @@
       "image": "https://www.mcabayarea.org/wp-content/uploads/2026/07/Tafseerah-Flyer-Shayh-MCA.png",
       "url": "https://www.mcabayarea.org/mec-events/tafseerah-professionals-halaqa/?occurrence=2026-12-20",
       "description": "Tafseerah is a unique summer halaqa series for professionals and adults, exploring the Qur'an in the order it was revealed to the Prophet Muhammad ﷺ .  Led by Shaykh Alauddin ElBakri, each session uncovers the spiritual, historical, and social context of revelation in an engaging and reflective setting. Refreshments providedWhen: Sundays | 7PM – 8:30 PMWhere: MCA Youth LoungeRSVP"
+    },
+    {
+      "title": "Fiqh of Ramadan w/ Dr. Shaykh Ahmed Khater",
+      "start": "2026-12-21T19:30:00-08:00",
+      "end": "2026-12-21T20:30:00-08:00",
+      "location": "",
+      "image": "",
+      "url": "https://www.mcabayarea.org/mec-events/fiqh-of-ramadan-w-dr-shaykh-ahmed-khater/?occurrence=2026-12-21",
+      "description": "Prepare for Ramadan by learning the essential rulings of fasting and worship. Join Dr. Shaykh Ahmed Khater for a 7-week class exploring the practical Fiqh every Muslim should know to observe Ramadan with knowledge and confidence.When: Every Monday | After Isha | Starting December 7Where: MCA Khadijah Banquet HallLearn More & Register"
     },
     {
       "title": "Brothers Tajweed Class at MCA",
@@ -308,6 +371,15 @@
       "image": "https://www.mcabayarea.org/wp-content/uploads/2026/07/Tafseerah-Flyer-Shayh-MCA.png",
       "url": "https://www.mcabayarea.org/mec-events/tafseerah-professionals-halaqa/?occurrence=2026-12-27",
       "description": "Tafseerah is a unique summer halaqa series for professionals and adults, exploring the Qur'an in the order it was revealed to the Prophet Muhammad ﷺ .  Led by Shaykh Alauddin ElBakri, each session uncovers the spiritual, historical, and social context of revelation in an engaging and reflective setting. Refreshments providedWhen: Sundays | 7PM – 8:30 PMWhere: MCA Youth LoungeRSVP"
+    },
+    {
+      "title": "Fiqh of Ramadan w/ Dr. Shaykh Ahmed Khater",
+      "start": "2026-12-28T19:30:00-08:00",
+      "end": "2026-12-28T20:30:00-08:00",
+      "location": "",
+      "image": "",
+      "url": "https://www.mcabayarea.org/mec-events/fiqh-of-ramadan-w-dr-shaykh-ahmed-khater/?occurrence=2026-12-28",
+      "description": "Prepare for Ramadan by learning the essential rulings of fasting and worship. Join Dr. Shaykh Ahmed Khater for a 7-week class exploring the practical Fiqh every Muslim should know to observe Ramadan with knowledge and confidence.When: Every Monday | After Isha | Starting December 7Where: MCA Khadijah Banquet HallLearn More & Register"
     },
     {
       "title": "Brothers Tajweed Class at MCA",
@@ -481,5 +553,54 @@
       "description": "Tafseerah is a unique summer halaqa series for professionals and adults, exploring the Qur'an in the order it was revealed to the Prophet Muhammad ﷺ .  Led by Shaykh Alauddin ElBakri, each session uncovers the spiritual, historical, and social context of revelation in an engaging and reflective setting. Refreshments providedWhen: Sundays | 7PM – 8:30 PMWhere: MCA Youth LoungeRSVP"
     }
   ],
-  "featured": []
+  "featured": [
+    {
+      "title": "Making the Most of Hardships w/ Sumayyah Rawashdeh (AMFT)",
+      "date_text": "Dec 18, 2026",
+      "time_text": "7:30PM - 9:00PM",
+      "url": "https://www.mcabayarea.org/mec-events/making-the-most-of-hardships/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/December-18th-Event-1.png",
+      "featured": true
+    },
+    {
+      "title": "Matcha & Memories",
+      "date_text": "Dec 18, 2026",
+      "time_text": "4:30PM - 6:00PM",
+      "url": "https://www.mcabayarea.org/mec-events/matcha-memories/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MatchaandMemories-scaled.png",
+      "featured": true
+    },
+    {
+      "title": "Movie Night for Sudan",
+      "date_text": "Dec 19, 2026",
+      "time_text": "7:30PM - 9:30PM",
+      "url": "https://www.mcabayarea.org/mec-events/movie-night-for-sudan/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MCA-Youth-Presents-Movie-Night-for-Sudan-1080-x-1350-px.png",
+      "featured": true
+    },
+    {
+      "title": "Muslim Authors Day!",
+      "date_text": "Dec 19, 2026",
+      "time_text": "4:45PM - 7:15PM",
+      "url": "https://www.mcabayarea.org/mec-events/muslim-authors-day/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/UPDATED-with-dinner-provided.png",
+      "featured": true
+    },
+    {
+      "title": "Tawhīd During Holidays",
+      "date_text": "Dec 19, 2026",
+      "time_text": "1:00PM - 3:00PM",
+      "url": "https://www.mcabayarea.org/mec-events/tawhid-during-holidays/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/ICNA-SIsters-8.5x11-1.png",
+      "featured": true
+    },
+    {
+      "title": "MCA 3.0 Live Tour",
+      "date_text": "Dec 20, 2026",
+      "time_text": "10:00AM - 12:00PM",
+      "url": "https://www.mcabayarea.org/mec-events/mca-3-0-live-tour/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/3.0-tour-video-8.5-x-11-in.png",
+      "featured": true
+    }
+  ]
 }
