@@ -1,5 +1,5 @@
 {
-    "date_scraped": "2026-12-12 20:19:44.096142",
+    "date_scraped": "2026-12-18 04:17:38.095780",
     "data": [
         {
             "location": "MCA",
@@ -7,12 +7,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Imam M.A. Azeez"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Sh. Saad Eldegwy"
                 }
             ]
         },
@@ -27,7 +27,7 @@
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Br. Ihab Badr"
                 }
             ]
         },
@@ -37,12 +37,12 @@
                 {
                     "label": "1st Jummah",
                     "time": "12:15 PM",
-                    "speaker": null
+                    "speaker": "Imam Tahir Anwar"
                 },
                 {
                     "label": "2nd Jummah",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Shaan Mukhtar"
                 }
             ]
         },
@@ -52,17 +52,17 @@
                 {
                     "label": "1st Jummah - Prospect Center",
                     "time": "12:30 PM",
-                    "speaker": null
+                    "speaker": "Chafik Ziadeh"
                 },
                 {
-                    "label": "2nd Jummah - LGIC",
+                    "label": "2nd Jummah - Prospect Center",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Imam Basil Farooq"
                 },
                 {
-                    "label": "3rd Jummah - Prospect Center",
+                    "label": "3rd Jummah - LGIC",
                     "time": "1:30 PM",
-                    "speaker": null
+                    "speaker": "Dr. Ramy Salah"
                 }
             ]
         },
@@ -244,12 +244,12 @@
                 {
                     "label": "Jummah 1",
                     "time": "12:25 PM",
-                    "speaker": null
+                    "speaker": "Ihab Badr"
                 },
                 {
                     "label": "Jummah 2",
                     "time": "1:25 PM",
-                    "speaker": null
+                    "speaker": "Imam Tahir Anwar"
                 }
             ]
         },
