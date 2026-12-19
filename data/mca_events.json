@@ -1,26 +1,8 @@
 {
   "source": "https://www.mcabayarea.org/events-calendar/",
-  "generated_at": "2026-12-18",
-  "count": 55,
+  "generated_at": "2026-12-19",
+  "count": 53,
   "events": [
-    {
-      "title": "Matcha & Memories: A Bloom and Belong Program",
-      "start": "2026-12-18T16:30:00-08:00",
-      "end": "2026-12-18T18:00:00-08:00",
-      "location": "",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MatchaandMemories-scaled.png",
-      "url": "https://www.mcabayarea.org/mec-events/matcha-memories/?occurrence=2026-12-18",
-      "description": "Sisters ages 11–14, join us as we reflect on the past year and look ahead to the growth and beauty of the next through fun scrapbooking and journaling!Speaker/Sponsor: Led by Sr. Mariam Sarhan, presented by MCA Youth and IRTIQA: Growth in FaithWhen: Friday, December 18th, 4:30 PM – 6:00 PMWhere: MCA Youth LoungeRSVP"
-    },
-    {
-      "title": "Making the Most of Hardships w/ Sumayyah Rawashdeh (AMFT)",
-      "start": "2026-12-18T19:30:00-08:00",
-      "end": "2026-12-18T21:00:00-08:00",
-      "location": "",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/Making-the-Most-of-Hardships.jpg",
-      "url": "https://www.mcabayarea.org/mec-events/making-the-most-of-hardships/?occurrence=2026-12-18",
-      "description": "Join the MCA Wellness Committee and Khalil Center for an insightful evening with Sumayyah Rawashdeh (AMFT) as we explore how to navigate life's hardships, build emotional resilience, and find opportunities for personal and spiritual growth through life's challenges.When: Friday, December 18 | 7:30 PM (After Isha)Where: MCA Khadijah Banquet Hall"
-    },
     {
       "title": "Free Food Distribution (Sign-Up Required) via Support Life Foundation",
       "start": "2026-12-19T08:00:00-08:00",
@@ -501,22 +483,6 @@
   ],
   "featured": [
     {
-      "title": "Making the Most of Hardships w/ Sumayyah Rawashdeh (AMFT)",
-      "date_text": "Dec 18, 2026",
-      "time_text": "7:30PM - 9:00PM",
-      "url": "https://www.mcabayarea.org/mec-events/making-the-most-of-hardships/",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/Making-the-Most-of-Hardships.jpg",
-      "featured": true
-    },
-    {
-      "title": "Matcha & Memories",
-      "date_text": "Dec 18, 2026",
-      "time_text": "4:30PM - 6:00PM",
-      "url": "https://www.mcabayarea.org/mec-events/matcha-memories/",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MatchaandMemories-scaled.png",
-      "featured": true
-    },
-    {
       "title": "Movie Night for Sudan",
       "date_text": "Dec 19, 2026",
       "time_text": "7:30PM - 9:30PM",
@@ -546,6 +512,22 @@
       "time_text": "10:00AM - 12:00PM",
       "url": "https://www.mcabayarea.org/mec-events/mca-3-0-live-tour/",
       "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/3.0-tour-video-8.5-x-11-in.png",
+      "featured": true
+    },
+    {
+      "title": "Ramadan Ready: Sisters’ Talk & Potluck Challenge",
+      "date_text": "Jan 09, 2027",
+      "time_text": "1:00PM - 4:00PM",
+      "url": "https://www.mcabayarea.org/mec-events/ramadan-ready/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/11/Ramadan-Ready-Sisters-Talk-Potluck-Challenge-Instagram-Post-45.png",
+      "featured": true
+    },
+    {
+      "title": "The Annual Quran Conference 2027",
+      "date_text": "Jan 29, 2027 to Jan 30, 2027",
+      "time_text": "6:00PM - 9:30PM",
+      "url": "https://www.mcabayarea.org/mec-events/the-annual-quran-conference/",
+      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/Quran-Conference-2027-1080-x-1320.png",
       "featured": true
     }
   ]
