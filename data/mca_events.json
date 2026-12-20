@@ -1,26 +1,8 @@
 {
   "source": "https://www.mcabayarea.org/events-calendar/",
-  "generated_at": "2026-12-19",
-  "count": 47,
+  "generated_at": "2026-12-20",
+  "count": 45,
   "events": [
-    {
-      "title": "Muslim Authors Day!",
-      "start": "2026-12-19T16:45:00-08:00",
-      "end": "2026-12-19T19:15:00-08:00",
-      "location": "",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/UPDATED-with-dinner-provided.png",
-      "url": "https://www.mcabayarea.org/mec-events/muslim-authors-day/?occurrence=2026-12-19",
-      "description": "Discover the diverse stories and voices within our community. Presented by MCA Sunshine Seniors welcoming the whole community to attend, this special gathering invites you to enjoy books, stories, and chai while also honoring our elders, founders, and veterans.Meet local authors writing on everything from navigating dementia and data viz to adventure, learn how to take your own book from idea to print, and enter for free raffle prizes.Light Dinner providedWhen: Saturday, December 19th | 4:50 PM (Maghrib to Isha)Where: MCA Khadijah Banquet Hall"
-    },
-    {
-      "title": "Movie Night for Sudan",
-      "start": "2026-12-19T19:15:00-08:00",
-      "end": "2026-12-19T21:45:00-08:00",
-      "location": "",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MCA-Youth-Presents-Movie-Night-for-Sudan-1080-x-1350-px.png",
-      "url": "https://www.mcabayarea.org/mec-events/movie-night-for-sudan/?occurrence=2026-12-19",
-      "description": "Join us for a special Movie Night for Sudan, where entertainment meets a meaningful cause! Enjoy an exciting evening with friends while coming together to support our brothers and sisters in Sudan.Featured Movie: Disney's Big HeroFREE pizza for registered attendeesDelicious snacks and boba available for purchase — bring cash!REGISTRATION REQUIRED!When: Saturday, December 19 | After Isha PrayerWhere: MCA Khadijah Banquet Hall"
-    },
     {
       "title": "MCA 3.0 Live Tour",
       "start": "2026-12-20T10:00:00-08:00",
@@ -428,30 +410,6 @@
     }
   ],
   "featured": [
-    {
-      "title": "Movie Night for Sudan",
-      "date_text": "Dec 19, 2026",
-      "time_text": "7:30PM - 9:30PM",
-      "url": "https://www.mcabayarea.org/mec-events/movie-night-for-sudan/",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/MCA-Youth-Presents-Movie-Night-for-Sudan-1080-x-1350-px.png",
-      "featured": true
-    },
-    {
-      "title": "Muslim Authors Day!",
-      "date_text": "Dec 19, 2026",
-      "time_text": "4:45PM - 7:15PM",
-      "url": "https://www.mcabayarea.org/mec-events/muslim-authors-day/",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/UPDATED-with-dinner-provided.png",
-      "featured": true
-    },
-    {
-      "title": "Tawhīd During Holidays",
-      "date_text": "Dec 19, 2026",
-      "time_text": "1:00PM - 3:00PM",
-      "url": "https://www.mcabayarea.org/mec-events/tawhid-during-holidays/",
-      "image": "https://www.mcabayarea.org/wp-content/uploads/2026/12/ICNA-SIsters-8.5x11-1.png",
-      "featured": true
-    },
     {
       "title": "MCA 3.0 Live Tour",
       "date_text": "Dec 20, 2026",
