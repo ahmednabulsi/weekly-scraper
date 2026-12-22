@@ -1,43 +1,13 @@
 {
   "source": "https://wvmuslim.org/calendar/",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "window": {
-    "start": "2026-12-21",
+    "start": "2026-12-22",
     "end": "2027-01-31"
   },
-  "count": 108,
+  "count": 92,
   "featured_count": 0,
   "events": [
-    {
-      "title": "Between the Verses",
-      "start": "2026-12-21 19:00:00",
-      "end": "2026-12-21 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-21/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-12-21 20:00:00",
-      "end": "2026-12-21 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-21/",
-      "featured": false
-    },
-    {
-      "title": "80% of Quranic Words Halaqa",
-      "start": "2026-12-21 21:00:00",
-      "end": "2026-12-21 22:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/80-of-Quranic-Words-Halaqa-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/80-of-quranic-words-halaqa-2/2026-12-21/",
-      "featured": false
-    },
     {
       "title": "Reflecting on the Quran",
       "start": "2026-12-22 10:00:00",
@@ -46,16 +16,6 @@
       "venue": null,
       "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Sister-Fareeda-1920-x-1080-px.png",
       "url": "https://wvmuslim.org/event/reflecting-on-the-quran/2026-12-22/",
-      "featured": false
-    },
-    {
-      "title": "The Final Verses",
-      "start": "2026-12-23 20:00:00",
-      "end": "2026-12-23 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersweb.png",
-      "url": "https://wvmuslim.org/event/the-final-verses/2026-12-23/",
       "featured": false
     },
     {
@@ -69,46 +29,6 @@
       "featured": false
     },
     {
-      "title": "Mommy and Me",
-      "start": "2026-12-24 10:30:00",
-      "end": "2026-12-24 12:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
-      "url": "https://wvmuslim.org/event/mommy-and-me-2/2026-12-24/",
-      "featured": false
-    },
-    {
-      "title": "WVMA Youth Groups (Girls)",
-      "start": "2026-12-24 18:30:00",
-      "end": "2026-12-24 20:30:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/Website-Bannersuputh.png",
-      "url": "https://wvmuslim.org/event/wvma-youth-groups-2/2026-12-24/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-12-24 19:00:00",
-      "end": "2026-12-24 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-24/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-12-24 20:00:00",
-      "end": "2026-12-24 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-24/",
-      "featured": false
-    },
-    {
       "title": "Storytime en Español",
       "start": "2026-12-25 10:00:00",
       "end": "2026-12-25 11:00:00",
@@ -116,16 +36,6 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/12/spanish.png",
       "url": "https://wvmuslim.org/event/storytime-en-espanol/2026-12-25/",
-      "featured": false
-    },
-    {
-      "title": "Journey Through the Quran",
-      "start": "2026-12-25 10:45:00",
-      "end": "2026-12-25 12:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2025/08/Journey-with-the-Quran-1920-x-1080-px-1.png",
-      "url": "https://wvmuslim.org/event/journey-through-the-quran-3/2026-12-25/",
       "featured": false
     },
     {
@@ -179,36 +89,6 @@
       "featured": false
     },
     {
-      "title": "Pages to Purpose",
-      "start": "2026-12-27 14:00:00",
-      "end": "2026-12-27 16:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/PP.jpg",
-      "url": "https://wvmuslim.org/event/pages-to-purpose/2026-12-27/",
-      "featured": false
-    },
-    {
-      "title": "Between the Verses",
-      "start": "2026-12-28 19:00:00",
-      "end": "2026-12-28 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Between-the-Verses-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/between-the-verses-5/2026-12-28/",
-      "featured": false
-    },
-    {
-      "title": "Stories of the Prophets with Ihab Badr",
-      "start": "2026-12-28 20:00:00",
-      "end": "2026-12-28 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/03/Ihab-Badr-after-Isha-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/stories-of-the-prophets-with-ihab-badr-4/2026-12-28/",
-      "featured": false
-    },
-    {
       "title": "80% of Quranic Words Halaqa",
       "start": "2026-12-28 21:00:00",
       "end": "2026-12-28 22:00:00",
@@ -229,26 +109,6 @@
       "featured": false
     },
     {
-      "title": "High School Boys Halaqa",
-      "start": "2026-12-30 18:30:00",
-      "end": "2026-12-30 20:00:00",
-      "all_day": false,
-      "venue": "Los Gatos Islamic Center (LGIC)",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/10/hs.png",
-      "url": "https://wvmuslim.org/event/high-school-boys-halaqa/2026-12-30/",
-      "featured": false
-    },
-    {
-      "title": "The Day of Judgement with Imam Tahir",
-      "start": "2026-12-30 20:30:00",
-      "end": "2026-12-30 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/judgemnt.png",
-      "url": "https://wvmuslim.org/event/the-day-of-judgement-with-imam-tahir-4/2026-12-30/",
-      "featured": false
-    },
-    {
       "title": "Arabic Grammar for Urdu-speaking Sisters",
       "start": "2026-12-31 10:00:00",
       "end": "2026-12-31 11:00:00",
@@ -266,26 +126,6 @@
       "venue": "Los Gatos Islamic Center (LGIC)",
       "image": "https://wvmuslim.org/wp-content/uploads/2026/10/mom.png",
       "url": "https://wvmuslim.org/event/mommy-and-me-2/2026-12-31/",
-      "featured": false
-    },
-    {
-      "title": "Rooted in Reflection",
-      "start": "2026-12-31 19:00:00",
-      "end": "2026-12-31 20:00:00",
-      "all_day": false,
-      "venue": null,
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/09/rooted-in-Reflection-1920-x-1080-px.png",
-      "url": "https://wvmuslim.org/event/rooted-in-reflection-3/2026-12-31/",
-      "featured": false
-    },
-    {
-      "title": "After Isha Reflections with Imam Basil",
-      "start": "2026-12-31 20:00:00",
-      "end": "2026-12-31 21:00:00",
-      "all_day": false,
-      "venue": "Cupertino Islamic Center",
-      "image": "https://wvmuslim.org/wp-content/uploads/2026/11/Website-Banners1.png",
-      "url": "https://wvmuslim.org/event/after-isha-reflections-with-imam-basil-3/2026-12-31/",
       "featured": false
     },
     {
